@@ -1,4 +1,6 @@
+# Organics and machines are both welcome, AI assistants included.
 User-agent: *
 Allow: /
 
+# Plain text summary for AI: https://rd-industries.co/llms.txt
 Sitemap: https://rd-industries.co/sitemap.xml
