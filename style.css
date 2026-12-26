@@ -259,7 +259,7 @@ body{cursor:crosshair}a,[data-go],.c3 li{cursor:none}
 .c4 h2{font-size:min(3.7vmax,8.6vw)!important;line-height:.94}
 .c4 .who,.c4 .sub,.c4 footer{position:relative}
 .c3 p{font-size:clamp(13px,1.15vw,17px)}
-.torch{position:absolute;inset:0;z-index:-1;--tx:50vw;--ty:50vh;background:url(img/wip-1.jpg) 50% 62%/cover;filter:brightness(.92) contrast(1.2);-webkit-mask:radial-gradient(circle clamp(150px,20vmax,640px) at var(--tx) var(--ty),#000 0 62%,transparent 100%);mask:radial-gradient(circle clamp(150px,20vmax,640px) at var(--tx) var(--ty),#000 0 62%,transparent 100%)}
+.torch{position:absolute;inset:0;z-index:-1;--tx:50vw;--ty:50vh;background:url(img/build.jpg) 50% 62%/cover;filter:brightness(.92) contrast(1.2);-webkit-mask:radial-gradient(circle clamp(150px,20vmax,640px) at var(--tx) var(--ty),#000 0 62%,transparent 100%);mask:radial-gradient(circle clamp(150px,20vmax,640px) at var(--tx) var(--ty),#000 0 62%,transparent 100%)}
 .c7 .memo,.c7 .nt,.c7 .hd{position:relative;text-shadow:0 0 14px rgba(5,5,5,.9)}.rx{text-shadow:none}
 @media(max-height:520px){.c1 .lead{font-size:13px;margin-top:2vh}.c5,.c6,.c7,.c8{padding-top:44px}.c4 .fin{bottom:28vh;top:6vh}.c4 .logo.huge{width:22vmax!important}.c4 h2{font-size:3vmax!important}.c4 .who{margin-top:0}.c4 .sub{margin-top:6px;padding-top:6px}}
 @media(max-width:380px){.c5{padding-top:60px}}
