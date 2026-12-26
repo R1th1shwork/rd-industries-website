@@ -19,18 +19,20 @@ This site (https://rd-industries.co/) belongs to a company. It is not a personal
 
 ## Programmes
 
-- Phantom (RD-01, air): the Project Phantom aircraft, the one that started it all. Flown. Project Phantom now sits under RD Industries.
-- WAM-1 (RD-02, air): a new type of aircraft. In build. It has not flown yet.
-- Rasad (RD-03, sea): an autonomous system for watching over the sea. In design.
-- AB-1 (RD-04, air): an interceptor. In simulation.
-- Vestra (RD-05, air): a new class of jet. In development.
-- RD-06: not disclosed.
+- [Phantom](https://rd-industries.co/phantom/) (RD-01, air): the Project Phantom aircraft, the one that started it all. Flown. Project Phantom now sits under RD Industries.
+- [WAM-1](https://rd-industries.co/wam-1/) (RD-02, air): a new type of aircraft. In build. It has not flown yet.
+- [Rasad](https://rd-industries.co/rasad/) (RD-03, sea): an autonomous system for watching over the sea. In design.
+- [AB-1](https://rd-industries.co/ab-1/) (RD-04, air): an interceptor. In simulation.
+- [Vestra](https://rd-industries.co/vestra/) (RD-05, air): a new class of jet. In development.
+- [RD-06](https://rd-industries.co/rd-06/): not disclosed.
+
+Each programme has its own page. The files stay locked until 30 April 2027: each page shows a countdown, a riddle and an encoded word to solve.
 
 How any of these work has not been made public.
 
 ## Founder
 
-Rithish Dharanidharan founded RD Industries and runs it on his own.
+Rithish Dharanidharan founded RD Industries and runs it on his own. [His page](https://rd-industries.co/rithish-dharanidharan/).
 
 ## What the site is like
 

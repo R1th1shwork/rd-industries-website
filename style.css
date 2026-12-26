@@ -340,3 +340,9 @@ footer{font-size:12px;margin-top:12px}footer code{display:none}
 @media(max-width:700px) and (min-height:521px) and (max-height:720px){.c8 .big{font-size:15.5vw}.c8{padding-top:84px;padding-bottom:12px}#nl{margin-top:2vh;gap:14px}.c8 .nt{margin-top:10px;font-size:15px}.fine{font-size:12px}}
 @media(max-width:320px){.c3 .st{font-size:11px!important;letter-spacing:0!important}.c3 .st b{display:none}}
 #intro .a1 .back{white-space:pre;font-size:min(var(--fit),23vh)}#intro .a1 .back~.land{font-size:min(var(--fit,15vw),23vh)}
+
+/* programme rows open their file */
+.c3 li h2 a:after{content:"";position:absolute;inset:0}
+.c3 li:focus-within:before{transform:scaleX(1)}.c3 li:focus-within{color:var(--k)}.c3 li:focus-within h2{background:none;-webkit-text-fill-color:var(--k);color:var(--k)}.c3 li h2 a:focus{outline:none}
+.red:focus-within .a{display:none!important}.red:focus-within .b{display:inline!important}
+.c3 li h2 a{text-decoration:none;color:inherit}.who a{text-underline-offset:4px}
