@@ -339,3 +339,4 @@ footer{font-size:12px;margin-top:12px}footer code{display:none}
 @media(max-width:700px) and (min-height:521px){.bp h2{font-size:min(25vw,14.5vh)}.c8 .gl:before,.c8 .gl:after{display:none!important}}
 @media(max-width:700px) and (min-height:521px) and (max-height:720px){.c8 .big{font-size:15.5vw}.c8{padding-top:84px;padding-bottom:12px}#nl{margin-top:2vh;gap:14px}.c8 .nt{margin-top:10px;font-size:15px}.fine{font-size:12px}}
 @media(max-width:320px){.c3 .st{font-size:11px!important;letter-spacing:0!important}.c3 .st b{display:none}}
+#intro .a1 .back{white-space:pre;font-size:min(var(--fit),23vh)}#intro .a1 .back~.land{font-size:min(var(--fit,15vw),23vh)}

@@ -20,7 +20,10 @@ function hook(){
   tz=land||city;
   if(land){var ld=document.getElementById("land"),nm0=new Intl.DisplayNames(["en"],{type:"region",style:"short"}).of(m.slice(0,2))||land;if(nm0==="United Arab Emirates")nm0="UAE";ld.textContent=nm0+".";ld.dataset.t=nm0+".";ld.style.setProperty("--fit",Math.min(17,170/(nm0.length+1)).toFixed(1)+"vw")}}catch(e){}
  var hr=new Date().getHours(),visits=0;try{visits=+localStorage.getItem("rdn")||0;localStorage.setItem("rdn",visits+1)}catch(e){}
- if(visits){var w1=acts[0].firstElementChild;w1.textContent="You again.";w1.dataset.t="You again."}
+ /* returning visitors: 2nd and 3rd visits are fixed, then it rotates, and regulars (10+) are sometimes let in */
+ if(visits){var vn=visits+1,mix=["Welcome back.\nWe noticed.","Back so soon?\nGood.","Signal\nreacquired.","Welcome\nback."],
+  hi=vn===2?"Signal\nreacquired.":vn===3?"Third contact\nlogged.":(vn>=10&&(vn%10===0||Math.random()<.35))?"You're one\nof us now.":mix[vn%4],w1=acts[0].firstElementChild;
+  w1.textContent=hi;w1.dataset.t=hi;w1.classList.add("back");w1.style.setProperty("--fit",Math.min(15,165/(Math.max.apply(null,hi.split("\n").map(function(l){return l.length}))+1)).toFixed(1)+"vw")}
  var rows=[["Local time",new Date().toLocaleTimeString("en-GB")+(hr<5?". Go to sleep":"")],["Position",tz],["Display",innerWidth+" x "+innerHeight+" px"],[touch?"Input":"Cursor",touch?"Touch. Skin contact":"Searching"],visits?["Visits",String(visits+1)]:["Pulse","Assumed"]],cv;
  rows.forEach(function(r){var d=document.createElement("div"),t=document.createElement("dt"),v=document.createElement("dd");t.textContent=r[0];v.textContent=r[1];d.appendChild(t);d.appendChild(v);dl.appendChild(d);if(r[0]==="Cursor")cv=v});
  intro.addEventListener("mousemove",function(e){if(touch||!(e.clientX||e.clientY))return;intro.style.setProperty("--mx",e.clientX+"px");intro.style.setProperty("--my",e.clientY+"px");if(cv){clearInterval(cv._t);cv.textContent="X "+e.clientX+"  Y "+e.clientY}},{passive:true});
