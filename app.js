@@ -48,7 +48,7 @@ function scrub(lp){var k=lp<.16?0:lp<.34?1:lp<.52?2:3;
 var r1=document.getElementById("r1"),r2=document.getElementById("r2"),r3=document.getElementById("r3"),r4=document.getElementById("r4"),bar=document.getElementById("bar");
 var clk=document.getElementById("clk");function tick(){if(clk)try{clk.textContent=new Date().toLocaleTimeString("en-GB",{timeZone:"Asia/Dubai"})}catch(e){}}tick();setInterval(tick,1000);
 var ret=document.getElementById("ret"),rt=document.getElementById("rt");
-addEventListener("mousemove",function(e){if(!ret||!(e.clientX||e.clientY))return;ret.classList.add("on");ret.style.transform="translate("+e.clientX+"px,"+e.clientY+"px)";rt.textContent="ORGANIC  X "+e.clientX+"/"+innerWidth+"  Y "+e.clientY+"/"+innerHeight},{passive:true});
+addEventListener("mousemove",function(e){if(!ret||!(e.clientX||e.clientY))return;ret.classList.add("on");ret.style.transform="translate("+e.clientX+"px,"+e.clientY+"px)";rt.textContent="X "+e.clientX+"  Y "+e.clientY},{passive:true});
 document.addEventListener("mouseleave",function(){if(ret)ret.classList.remove("on")});
 
 /* tactical layer: radar scope, tracked targets, cursor lock, sonar ping, target log, altimeter */
