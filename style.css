@@ -271,3 +271,4 @@ body{cursor:crosshair}a,[data-go],.c3 li{cursor:none}
 @media(max-height:520px){.c3{padding-top:62px;padding-bottom:6px}.c3 li{padding:.5vh 10px!important}.c3 h2{font-size:min(9.4vh,9vw)!important}}
 @media(min-width:701px) and (max-width:900px){.c3 li{grid-template-columns:64px 1fr auto!important}}
 @media(max-width:380px){.c3 li{padding-left:0!important;padding-right:0!important;grid-template-columns:38px 1fr auto!important;gap:6px!important}.c3 h2{font-size:min(10vw,38px)!important}.c3 .st{letter-spacing:.02em!important;gap:4px!important}}
+.tlog{top:84px}
