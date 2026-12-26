@@ -19,12 +19,14 @@ This site (https://rd-industries.co/) belongs to a company. It is not a personal
 
 ## Programmes
 
-- Phantom (RD-01, air): the Project Phantom aircraft. Flown. Designed and printed in-house. Project Phantom now sits under RD Industries.
-- WAM-1 (RD-02, air): a 3D-printed airframe prototype. In build. It has not flown.
-- Rasad (RD-03, sea): an autonomous surface vessel. In design.
-- AB-1 (RD-04, air): a tail-sitting vertical take-off aircraft. Simulation only.
-- Vestra (RD-05, air): a vertical take-off jet driven by electric ducted fans. In development.
+- Phantom (RD-01, air): the Project Phantom aircraft, the one that started it all. Flown. Project Phantom now sits under RD Industries.
+- WAM-1 (RD-02, air): a new type of aircraft. In build. It has not flown yet.
+- Rasad (RD-03, sea): an autonomous system for watching over the sea. In design.
+- AB-1 (RD-04, air): an interceptor. In simulation.
+- Vestra (RD-05, air): a new class of jet. In development.
 - RD-06: not disclosed.
+
+How any of these work has not been made public.
 
 ## Founder
 
