@@ -60,3 +60,8 @@
 .file h1{font-size:min(var(--fs,23vw),31vh)}
 @media(max-width:700px){.file:not(.bio) h1{font-size:min(var(--fs,29vw),24vh)}}
 .ci.long{font-size:clamp(17px,min(1.4vw,2.5vh),36px)!important;letter-spacing:.02em}
+.aw{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,5vh,60px) clamp(20px,4vw,70px);margin-bottom:clamp(36px,6vh,70px)}
+.aw li{border-top:1px solid rgba(236,232,221,.5);padding-top:12px}
+.aw strong{display:block;font-weight:850;font-stretch:62%;text-transform:uppercase;font-size:clamp(38px,5.2vw,92px);line-height:.92;text-wrap:balance}
+.aw h3{font-size:clamp(19px,1.7vw,32px);font-weight:700;line-height:1.2;margin-top:10px}.aw p{font-size:clamp(16px,1.2vw,24px);line-height:1.45;margin-top:3px;opacity:.85}
+@media(max-width:700px){.aw{grid-template-columns:1fr;gap:28px}.aw strong{font-size:13vw}}
