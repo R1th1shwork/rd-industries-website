@@ -45,6 +45,18 @@ function prog(){return Math.min(1,Math.max(0,scrollY/span()))}
 function typing(){var x=document.activeElement;return x&&x.tagName==="INPUT"}
 function setCh(i){if(i===cur||(typing()&&cur>=0))return;var first=cur<0;cur=i;secs.forEach(function(s,j){s.classList.toggle("on",j===i)});navs.forEach(function(a,j){a.classList.toggle("on",j===i)});if(cnt)cnt.textContent="0"+(i+1)+" / 0"+N;
  if(!first&&B.classList.contains("ready")){decAll(secs[i]);[].slice.call(secs[i].querySelectorAll(".gl")).forEach(function(e,k){setTimeout(function(){burst(e)},120+k*120)})}}
+/* fit: on phones and foldables, shrink a chapter's headlines until it clears the menu and the bottom edge */
+var HS="h1,.hd,.big,.bp h2,.doc,.fld h3,.c3 h2,.cd,.memo";
+function fit(s){var small=innerWidth<=1000||innerHeight<=520,hs=[].slice.call(s.querySelectorAll(HS)),kids=[].slice.call(s.children).filter(function(e){return getComputedStyle(e).position!=="absolute"});
+ hs.concat(kids).forEach(function(e){e.style.zoom=""});var fin=s.querySelector(".fin");if(fin){fin.style.cssText=""}
+ if(!small)return;var top=innerWidth<=700&&innerHeight>520?80:innerHeight<=520?64:78;
+ if(fin){var lim=kids.filter(function(e){return e!==fin})[0].offsetTop-10,b=0;[].slice.call(fin.children).forEach(function(e){b=Math.max(b,e.offsetTop+e.offsetHeight)});if(b>lim||fin.firstElementChild.offsetTop<top){fin.style.top=top-20+"px";fin.style.bottom=s.clientHeight-lim+"px";var ih=0;[].slice.call(fin.children).forEach(function(e){ih+=e.offsetHeight+18});if(ih>lim-top+20)fin.style.zoom=Math.max(.5,(lim-top+20)/ih)}return}
+ function bad(){var a=1e9,b=-1e9;kids.forEach(function(e){var z=+e.style.zoom||1,r=e.offsetTop,h=e.offsetHeight;if(!h)return;a=Math.min(a,r);b=Math.max(b,r+h)});return a<top||b>s.clientHeight-8}
+ for(var k=1;k>.5&&bad();k-=.05)hs.forEach(function(e){e.style.zoom=k});
+ if(bad()&&!s.classList.contains("c3")){hs.forEach(function(e){e.style.zoom=""});var j=.95;for(;j>.6;j-=.05){kids.forEach(function(e){e.style.zoom=j});if(!bad())break}}}
+function fitAll(){secs.forEach(fit)}
+fitAll();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitAll);
+var lw=innerWidth,ft;addEventListener("resize",function(){var c=cur,turn=innerWidth!==lw;lw=innerWidth;clearTimeout(ft);ft=setTimeout(function(){if(typing())return;fitAll();if(turn&&c>=0)scrollTo(0,(c+.5)*span()/N)},120)});
 /* chapter-local scrub (chapter 2: Build, Protect, Serve, then the doctrine) */
 function scrub(lp){var k=lp<.16?0:lp<.34?1:lp<.52?2:3;
  bps.forEach(function(b,j){b.classList.toggle("lit",j===k||(k===3&&false));b.classList.toggle("past",j<k&&k<3)});
