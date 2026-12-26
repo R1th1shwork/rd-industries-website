@@ -266,3 +266,8 @@ body{cursor:crosshair}a,[data-go],.c3 li{cursor:none}
 
 #intro .land{opacity:0;font-size:min(var(--fit,17vw),34vh);background:var(--chrome);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
 #intro .land.in{opacity:1}#intro .a1 b{font-size:min(17vw,34vh)}#intro .a1 .land{font-size:min(var(--fit,17vw),34vh);margin-top:.04em}
+/* six programmes */
+@media(min-width:701px){.c3 li{grid-template-columns:64px minmax(0,1.1fr) minmax(0,1fr) 150px;padding-top:clamp(7px,1.35vh,20px);padding-bottom:clamp(7px,1.35vh,20px)}.c3 h2{font-size:clamp(30px,min(6vw,10.4vh),104px)}}
+@media(max-height:520px){.c3{padding-top:62px;padding-bottom:6px}.c3 li{padding:.5vh 10px!important}.c3 h2{font-size:min(9.4vh,9vw)!important}}
+@media(min-width:701px) and (max-width:900px){.c3 li{grid-template-columns:64px 1fr auto!important}}
+@media(max-width:380px){.c3 li{padding-left:0!important;padding-right:0!important;grid-template-columns:38px 1fr auto!important;gap:6px!important}.c3 h2{font-size:min(10vw,38px)!important}.c3 .st{letter-spacing:.02em!important;gap:4px!important}}
