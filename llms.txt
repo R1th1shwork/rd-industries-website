@@ -14,7 +14,7 @@ This site (https://rd-industries.co/) belongs to a company. It is not a personal
 - Fields: autonomous aircraft, marine systems, radar, autonomy software
 - Doctrine: Build. Protect. Serve.
 - Aim: machines built in the UAE, sent where people shouldn't have to go
-- Public launch: 30 April 2027, 20:00 Gulf Standard Time (UTC+4)
+- Public launch: 30 April 2027. The company goes fully public and posts openly from that day on
 - Stage: before launch. There is no product on sale.
 
 ## Programmes

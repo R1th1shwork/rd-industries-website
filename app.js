@@ -176,13 +176,13 @@ if(nl){var nm=document.getElementById("nm"),nb=document.getElementById("nb"),bus
   busy=false;nb.disabled=false;nb.textContent="Subscribe";
   if(ok){nl.classList.add("done");say("You're on the list, "+name.split(/\s+/)[0]+".");if(window.__hudLog)window.__hudLog("ORGANIC ENLISTED")}
   else say(closed?"Signups aren't open yet. Try again soon.":"That didn't go through. Try again in a minute.",1)})}
-/* launch countdown: 30 April 2027, 20:00 UAE. Click it: decimal, hex, binary, Morse. */
-var LA=Date.UTC(2027,3,30,16,0,0),cd=document.getElementById("cd"),cds=[0,1,2,3].map(function(i){return document.getElementById("cd"+i)}),cmode=0;
+/* launch countdown: end of 30 April 2027, UAE. Click it: decimal, hex, binary, Morse. */
+var LA=Date.UTC(2027,3,30,20,0,0),cd=document.getElementById("cd"),cds=[0,1,2,3].map(function(i){return document.getElementById("cd"+i)}),cmode=0;
 var MD=["-----",".----","..---","...--","....-",".....","-....","--...","---..","----."];
 function cfmt(v,i){return cmode===1?v.toString(16).toUpperCase().padStart(2,"0"):cmode===2?v.toString(2).padStart(i?6:7,"0"):cmode===3?String(v).padStart(2,"0").split("").map(function(c){return MD[c]}).join(" "):String(v).padStart(i?2:3,"0")}
 function left(){return Math.max(0,Math.floor((LA-Date.now())/1000))}
 function paint(s){[Math.floor(s/86400),Math.floor(s/3600)%24,Math.floor(s/60)%60,s%60].forEach(function(v,i){var t=cfmt(v,i);if(cds[i].textContent!==t)cds[i].textContent=t})}
-function cdt(){if(!cd)return;var s=left();if(!s){cd.previousElementSibling.textContent="The covers are off";cd.hidden=true;return}paint(s);setTimeout(cdt,1000-Date.now()%1000+5)}
+function cdt(){if(!cd)return;var s=left();if(!s){cd.previousElementSibling.textContent="We are live";cd.hidden=true;return}paint(s);setTimeout(cdt,1000-Date.now()%1000+5)}
 cdt();
 /* Easter eggs. All quiet until found. */
 var toastEl=document.getElementById("toast");
