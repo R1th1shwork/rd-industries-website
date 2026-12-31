@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My Angry Bird ♥ — for Aishu</title>
+  <meta name="description" content="My Angry Bird — a little love page for Aishwariya, from Rithu.">
+  <meta name="theme-color" content="#f9d9e3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%97%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="lock.js"></script>
+</head>
+<body>
+
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- HERO -->
+    <header class="hero" id="top">
+      <p class="pill">💌 my angry bird · for aishwariya</p>
+      <h1>Hey, my <em>Aishu baby</em> ♥</h1>
+      <p class="hero-sub">from your Rithu baby — your favorite admirer</p>
+      <button class="hero-heart" id="heroHeart" aria-label="Tap the heart">
+        <span>♥</span>
+      </button>
+      <p class="hint" id="heartHint">tap me. i dare you.</p>
+      <a class="scroll-cue" href="#us">scroll, my love ↓</a>
+      <a class="scroll-cue scroll-cue-alt" href="angry-bird.html">page two, for my angry bird 🐦 →</a>
+    </header>
+
+    <!-- US, RIGHT NOW -->
+    <section class="card" id="us">
+      <p class="pill">⏳ us, right now</p>
+      <h2>Every second with you counts</h2>
+      <p class="sub">you confessed on 10 October 2025 — the happiest day of my year</p>
+      <div class="stat-grid">
+        <div class="stat"><b id="daysTogether">–</b><span>days together</span></div>
+        <div class="stat"><b id="daysDate">–</b><span>days since our first date</span></div>
+        <div class="stat"><b id="daysKiss">–</b><span>days since our first kiss</span></div>
+        <div class="stat"><b id="daysAnniv">–</b><span>days to our next anniversary</span></div>
+      </div>
+      <p class="ticker" id="liveTogether">…</p>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="card" id="countdown">
+      <p class="pill">⏰ counting down</p>
+      <h2>Until our next anniversary</h2>
+      <p class="sub" id="annivLabel">10 October</p>
+      <div class="cd">
+        <div class="cd-box"><b id="cdD">0</b><span>days</span></div>
+        <div class="cd-box"><b id="cdH">0</b><span>hours</span></div>
+        <div class="cd-box"><b id="cdM">0</b><span>mins</span></div>
+        <div class="cd-box"><b id="cdS">0</b><span>secs</span></div>
+      </div>
+      <p class="tiny" id="cdNote"></p>
+    </section>
+
+    <!-- LOVE LETTER -->
+    <section class="card" id="letter">
+      <p class="pill">💌 a letter for you</p>
+      <h2>A letter to keep</h2>
+      <p class="sub">open it slowly. it is from my whole heart.</p>
+      <div class="envelope-wrap" id="envelopeWrap">
+        <button class="envelope" id="envelope" aria-label="Open the letter" aria-expanded="false">
+          <span class="env-back"></span>
+          <span class="env-note">for my Aishu ♥</span>
+          <span class="env-flap"></span>
+          <span class="env-seal">♥</span>
+        </button>
+        <p class="hint" id="envHint">tap to open</p>
+      </div>
+      <article class="letter-paper" id="letterPaper" hidden>
+        <p class="letter-top">My dearest Aishu baby,</p>
+        <p>I still remember 10 October 2025. You confessed to me. I was the happiest boy alive. I had been waiting to hear those words from you, and when you finally said them, my whole heart smiled. That was the best day of my year.</p>
+        <p>On our first date, I could not stop looking at you. I was quiet, but my heart was very loud. And on 21 November, around 7 at night, you kissed me. My whole world went soft. I still smile when I remember it.</p>
+        <p>I love calling you my angry bird, my penguin, my sweet potato, my cutie pie, my madam. I love it when you get a little mad at me, and I love making you smile again even more.</p>
+        <p>We are still young. I know that. But I know what I feel. You are my favorite person, and I am not confused about that at all.</p>
+        <p>Thank you for everything. Thank you for every laugh, every silly fight we got through, and every day you stayed. I am sorry for the days I was not good enough. I am trying to be better for you.</p>
+        <p>This is my promise: wherever this life goes, I want to be next to you for all of it. I will love you a little more every day.</p>
+        <p class="sign">forever yours,<br>your Rithu baby ♥</p>
+      </article>
+    </section>
+
+    <!-- SORRY -->
+    <section class="card card-soft" id="sorry">
+      <p class="pill">🥺 i’m sorry</p>
+      <h2>Aishu, I’m really sorry</h2>
+      <p class="sub">i need you to read this one</p>
+      <div class="sorry-body">
+        <p>I know I have not been my best lately. I replied late. I left you waiting. I ignored you when you needed me, and I made you feel small. That was wrong. You never deserved that.</p>
+        <p>I know “sorry” is just a word. But I mean it with everything in me. I am sorry for the late replies. I am sorry for the silence. I am sorry for every time you waited and I did not show up the way you needed.</p>
+        <p>I am not going to promise that I will be perfect. I will not be. But I promise I will try my best for you. Every single day. You are worth trying for, Aishu.</p>
+        <p>I really, really miss you, sweetheart. My day feels empty without my angry bird. Please forgive your Rithu baby?</p>
+      </div>
+      <p class="sign">— your Rithu baby, your favorite admirer ♥</p>
+      <button class="btn-ghost" id="hugBtn">send me a hug back 🫂</button>
+    </section>
+
+    <!-- BLUSH LINES -->
+    <section class="card" id="blush">
+      <p class="pill">🫣 blush warning</p>
+      <h2>Little things I think about you</h2>
+      <p class="sub">tap for the next one. don’t blame me if you blush.</p>
+      <div class="line-card" id="lineCard">
+        <p id="lineText">You are the cutest angry bird I have ever seen. Even when you are mad, I still want to hug you.</p>
+      </div>
+      <button class="btn" id="nextLine">another one ♥</button>
+    </section>
+
+    <!-- MOON -->
+    <section class="card" id="moon">
+      <p class="pill">🌙 31 october 2025</p>
+      <h2>The moon on our first date</h2>
+      <p class="sub" id="moonDate">31 October 2025. Yes, I looked it up.</p>
+      <div class="moon-stage">
+        <span class="moon-orbit" aria-hidden="true"></span>
+        <canvas id="moonCanvas" width="240" height="240" aria-label="The moon on our first date"></canvas>
+      </div>
+      <p class="pill pill-moon" id="moonPhase">• waxing gibbous</p>
+      <p class="tiny" id="moonKiss"></p>
+      <p class="hint" id="moonHint">tap the moon… i think it remembers something.</p>
+    </section>
+
+    <!-- SONGS -->
+    <section class="card" id="songs">
+      <p class="pill">💿 side a · our songs</p>
+      <h2>Songs that remind me of you</h2>
+      <p class="sub">press play and think of me</p>
+      <div class="tracklist" id="tracklist"></div>
+
+      <p class="pill pill-gap">🌙 side b · late night drive</p>
+      <h3 class="h3">Our secret playlist</h3>
+      <p class="sub">the songs for the long rides with you</p>
+      <div class="mini-list" id="miniList"></div>
+      <p class="tiny">plays open in YouTube</p>
+    </section>
+
+    <!-- COMPATIBILITY -->
+    <section class="card" id="compat">
+      <p class="pill">💘 love test</p>
+      <h2>Compatibility Calculator</h2>
+      <p class="sub">enter your names to see how compatible you are</p>
+      <div class="compat-row">
+        <label class="compat-field">
+          <span>her</span>
+          <input id="nameHer" type="text" value="Aishwariya" autocomplete="off" maxlength="24" placeholder="Her name">
+        </label>
+        <span class="compat-heart" aria-hidden="true">♥</span>
+        <label class="compat-field">
+          <span>you</span>
+          <input id="nameYou" type="text" value="Rithu" autocomplete="off" maxlength="24" placeholder="Enter your name">
+        </label>
+      </div>
+      <button class="btn btn-wide" id="calcBtn">Calculate compatibility</button>
+      <div class="compat-result" id="compatResult" hidden>
+        <b id="compatScore">0%</b>
+        <div class="bar"><i id="compatBar"></i></div>
+        <p id="compatMsg"></p>
+      </div>
+    </section>
+
+    <!-- NEW YEAR -->
+    <section class="card" id="newyear">
+      <p class="pill">🎉 happy new year, my love</p>
+      <h2>My only resolution</h2>
+      <div class="quote-list">
+        <blockquote>My only resolution is the same as last year: love you a little more every day. Happy new year, my love.</blockquote>
+        <blockquote>Of everything this year gave me, you are the part I would keep. Happy new year, my love.</blockquote>
+        <blockquote>Wherever this year takes us, I want to be next to you for all of it.</blockquote>
+      </div>
+      <p class="sign">— your Rithu baby ♥</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><b>My Angry Bird</b> · made with all my heart by <b>your Rithu baby</b> ♥</p>
+    <p class="hint">psst… some hearts on this page are hiding secrets. tap them.</p>
+    <button class="secret-heart" id="footHeart" aria-label="A tiny hidden heart">♥</button>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <p class="pill" id="modalPill">secret found</p>
+      <h3 id="modalTitle">You found a secret!</h3>
+      <p id="modalText"></p>
+      <button class="btn" id="modalClose">okay, close ♥</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
