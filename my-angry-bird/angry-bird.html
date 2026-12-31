@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>My Angry Bird ♥ — page two</title>
+  <meta name="description" content="A little forgiveness page for my angry bird, Aishwariya.">
+  <meta name="theme-color" content="#f9d9e3">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%A6%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Nunito:wght@400;600;700;800&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="lock.js"></script>
+  <style>
+    .bird {
+      width: 150px;
+      height: 150px;
+      margin: 8px auto 4px;
+      border: 0;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 84px;
+      line-height: 1;
+      background: radial-gradient(circle at 32% 28%, #ffe3ea, #f9c3d3 60%, #f3a6bd);
+      box-shadow: 0 14px 30px rgba(190, 60, 110, 0.28), inset 0 -6px 12px rgba(170, 40, 90, 0.12);
+      transition: transform 0.15s ease;
+      -webkit-tap-highlight-color: transparent;
+      touch-action: manipulation;
+      animation: birdBob 2.2s ease-in-out infinite;
+    }
+    .bird:active { transform: scale(0.92); }
+    @keyframes birdBob {
+      0%, 100% { transform: translateY(0) rotate(-2deg); }
+      50% { transform: translateY(-7px) rotate(2deg); }
+    }
+    .bird-msg {
+      font-family: var(--font-head);
+      font-weight: 700;
+      font-size: 1.18rem;
+      color: var(--ink);
+      min-height: 3.2em;
+      margin: 10px 0 0;
+      line-height: 1.35;
+    }
+    .meter-wrap { margin: 6px 0 18px; }
+    .meter-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b05575;
+      margin-bottom: 6px;
+    }
+    .meter {
+      height: 18px;
+      border-radius: 999px;
+      background: #fbe0e8;
+      border: 1px solid var(--pink-line);
+      overflow: hidden;
+    }
+    .meter i {
+      display: block;
+      height: 100%;
+      width: 55%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #f7a6bd, #d64c7e, #a5205a);
+      transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .choice-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .choice-row .btn { padding: 14px 10px; font-size: 0.95rem; }
+    .btn-mad {
+      background: linear-gradient(135deg, #f0e3ea, #f6d3df);
+      color: var(--rose-deep);
+      box-shadow: 0 8px 18px rgba(190, 90, 120, 0.18);
+    }
+    .choice-msg {
+      font-weight: 700;
+      color: var(--rose-deep);
+      font-size: 0.96rem;
+      min-height: 2.6em;
+      margin: 6px 0 0;
+    }
+    .certificate {
+      margin-top: 8px;
+      border: 2px dashed #e39ab2;
+      border-radius: 22px;
+      padding: 22px 18px 18px;
+      background:
+        radial-gradient(circle at 50% 0%, #fff3f7, transparent 70%),
+        var(--paper);
+      text-align: center;
+    }
+    .certificate .cert-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #b05575;
+      margin: 0 0 8px;
+    }
+    .certificate h3 {
+      font-family: var(--font-head);
+      font-weight: 900;
+      font-size: 1.5rem;
+      color: var(--ink);
+      margin: 0 0 8px;
+      line-height: 1.15;
+    }
+    .certificate p {
+      margin: 0 0 10px;
+      color: #7a4358;
+      font-size: 0.96rem;
+      line-height: 1.65;
+    }
+    .certificate .cert-names {
+      font-family: var(--font-hand);
+      font-size: 1.7rem;
+      color: var(--rose-deep);
+      margin: 4px 0 6px;
+      line-height: 1.15;
+    }
+    .certificate .sign { text-align: right; }
+    .back-link { margin-top: 18px; display: inline-block; }
+  </style>
+</head>
+<body>
+
+  <div class="bg-hearts" id="bgHearts" aria-hidden="true"></div>
+
+  <main>
+
+    <!-- CALM THE BIRD -->
+    <section class="card" id="calm">
+      <p class="pill">🐦 my angry bird · page two</p>
+      <h1 class="hero-title">Okay, my <em>angry bird</em>…</h1>
+      <p class="sub">tap the bird. let’s see if I can make her smile again.</p>
+      <button class="bird" id="bird" aria-label="Tap the bird">😡</button>
+      <p class="bird-msg" id="birdMsg">Someone is still a little mad at Rithu…</p>
+      <p class="hint" id="birdHint">tap the bird a few times ♥</p>
+    </section>
+
+    <!-- FORGIVE-O-METER -->
+    <section class="card" id="forgive">
+      <p class="pill">🥺 forgive-o-meter</p>
+      <h2>So… do you forgive me?</h2>
+      <p class="sub">be honest. i can take it. (i think.)</p>
+      <div class="meter-wrap">
+        <div class="meter-label"><span>still mad</span><span>all mine again</span></div>
+        <div class="meter"><i id="meterFill"></i></div>
+      </div>
+      <div class="choice-row">
+        <button class="btn btn-mad" id="madBtn">still a little mad 😤</button>
+        <button class="btn" id="forgiveBtn">i forgive you ♥</button>
+      </div>
+      <p class="choice-msg" id="choiceMsg">your move, madam.</p>
+    </section>
+
+    <!-- CERTIFICATE -->
+    <section class="card card-soft" id="cert">
+      <p class="pill">🏅 official document</p>
+      <h2>Certificate of Angry Bird</h2>
+      <div class="certificate">
+        <p class="cert-kicker">This certifies that</p>
+        <p class="cert-names">Aishwariya</p>
+        <p>also known as <b>Aishu baby</b>, is officially and forever</p>
+        <h3>Rithu’s Angry Bird ♥</h3>
+        <p>and also his madam, cutie pie, sweet potato and little penguin. Even when she is mad. Especially when she is mad.</p>
+        <p>This certificate never expires. Not today. Not ever.</p>
+        <p class="sign">— your Rithu baby,<br>your favorite admirer ♥</p>
+      </div>
+      <a class="scroll-cue back-link" href="index.html">← back to our page</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>made with all my heart by <b>your Rithu baby</b> ♥</p>
+    <p class="hint">my angry bird · est. 10 october 2025</p>
+  </footer>
+
+  <div class="toast" id="toast" hidden></div>
+
+  <script>
+    (function bgHearts() {
+      const wrap = document.getElementById("bgHearts");
+      const glyphs = ["♥", "♡", "🐦", "❥"];
+      for (let i = 0; i < 12; i++) {
+        const s = document.createElement("span");
+        s.className = "bg-heart";
+        s.textContent = glyphs[i % glyphs.length];
+        s.style.left = Math.random() * 96 + "%";
+        s.style.top = Math.random() * 96 + "%";
+        s.style.fontSize = 10 + Math.random() * 24 + "px";
+        s.style.animationDuration = 6 + Math.random() * 7 + "s";
+        s.style.animationDelay = -Math.random() * 8 + "s";
+        s.style.opacity = 0.2 + Math.random() * 0.3;
+        wrap.appendChild(s);
+      }
+    })();
+
+    const $ = (id) => document.getElementById(id);
+
+    let toastTimer;
+    function toast(msg) {
+      const t = $("toast");
+      t.textContent = msg;
+      t.hidden = false;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => (t.hidden = true), 2400);
+    }
+
+    function heartBurst(x, y, count) {
+      for (let i = 0; i < count; i++) {
+        const h = document.createElement("span");
+        h.className = "confetti";
+        h.textContent = Math.random() < 0.5 ? "♥" : "💗";
+        const ang = Math.random() * Math.PI * 2;
+        const dist = 60 + Math.random() * 150;
+        h.style.left = x + "px";
+        h.style.top = y + "px";
+        h.style.setProperty("--dx", Math.cos(ang) * dist + "px");
+        h.style.setProperty("--dy", Math.sin(ang) * dist - 40 + "px");
+        h.style.setProperty("--rot", Math.random() * 360 - 180 + "deg");
+        h.style.fontSize = 12 + Math.random() * 16 + "px";
+        document.body.appendChild(h);
+        setTimeout(() => h.remove(), 1000);
+      }
+    }
+
+    /* ---- calm the bird ---- */
+    const STAGES = [
+      { face: "😡", msg: "Someone is still a little mad at Rithu…" },
+      { face: "😤", msg: "Hmph. “Sorry” better come with a lot of effort." },
+      { face: "🥺", msg: "Okay… that pout is dangerous. I miss you, Aishu." },
+      { face: "🥰", msg: "There she is. My cutie pie. My whole heart." },
+    ];
+    let stage = 0;
+    $("bird").addEventListener("click", (e) => {
+      const btn = e.currentTarget;
+      if (stage < STAGES.length - 1) stage++;
+      else {
+        heartBurst(innerWidth / 2, innerHeight / 2, 18);
+        toast("the bird is happy again ♥");
+      }
+      btn.textContent = STAGES[stage].face;
+      $("birdMsg").textContent = STAGES[stage].msg;
+      $("birdHint").textContent =
+        stage < STAGES.length - 1 ? "she is softening… keep tapping" : "tappy again for hearts ♥";
+      const r = btn.getBoundingClientRect();
+      heartBurst(r.left + r.width / 2, r.top + r.height / 2, 5);
+    });
+
+    /* ---- forgive-o-meter ---- */
+    let meter = 55; // starts a little low: she is still a bit mad
+    const fill = $("meterFill");
+    const choiceMsg = $("choiceMsg");
+    const madLines = [
+      "still mad? fair. i deserve that. press again, i can take it.",
+      "okay, okay… i will not ignore you again. i promise.",
+      "my angry bird is really good at being angry. it’s kind of cute.",
+      "hmm. the meter won’t go lower than this. love wins, sorry. ♥",
+    ];
+    let madCount = 0;
+
+    function setMeter(v) {
+      meter = Math.max(28, Math.min(100, v));
+      fill.style.width = meter + "%";
+    }
+    setMeter(meter);
+
+    $("madBtn").addEventListener("click", (e) => {
+      setMeter(meter - 9);
+      choiceMsg.textContent = madLines[Math.min(madCount, madLines.length - 1)];
+      madCount++;
+      const r = e.currentTarget.getBoundingClientRect();
+      heartBurst(r.left + r.width / 2, r.top, 4);
+    });
+
+    $("forgiveBtn").addEventListener("click", (e) => {
+      setMeter(100);
+      choiceMsg.textContent =
+        "Best. Decision. Ever. I promise to be better for you, Aishu baby. I love you so much. ♥";
+      const r = e.currentTarget.getBoundingClientRect();
+      heartBurst(r.left + r.width / 2, r.top, 16);
+      heartBurst(innerWidth / 2, innerHeight / 2, 14);
+      toast("thank you, my Aishu baby ♥");
+    });
+
+    console.log(
+      "%cYou found page two, my angry bird ♥ — I love you. — Rithu",
+      "font-size:16px; color:#c2265d; font-weight:bold; padding:6px;"
+    );
+  </script>
+</body>
+</html>
